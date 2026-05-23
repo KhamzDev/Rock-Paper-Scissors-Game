@@ -1,0 +1,33 @@
+.main{
+    margin: 0;
+    position: relative;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.display{
+    position: relative;
+    font-size: 2em;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    background-color: antiquewhite;
+}
+.choice button{
+    font-size: 5em;
+    min-width: 150px;
+    border-radius: 200px;
+    padding: 20px 10px;
+    background-color: aqua;
+    transition: 0.25s;
+    cursor: pointer;
+}
+.choice button:hover{
+    font-size: 5.1em;
+    background-color: hsl(180, 100%, 45%);
+}
+.choice button:active{
+    font-size: 4.9em;
+    background-color: hsl(180, 99%, 38%);
+}
